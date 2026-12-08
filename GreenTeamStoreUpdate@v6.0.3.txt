@@ -1,0 +1,24 @@
+Greenie Store v6.0.3
+====================
+
+New: greenie: URL scheme
+- greenie: opens the Greenie Store home page.
+- greenie:game-id opens that game's page in the Store.
+- greenie://store and greenie://home open the Store.
+- Existing greeniestore: links and greeniestore://open/game-id links remain supported.
+
+Greenie game package files
+- Double-clicking a valid .greenie file opens the compact Greenie Store install confirmation.
+- Files may be named game.greenie, gameinstaller.greenie, or any other name ending in .greenie.
+- The package contains only a game ID; the Store fetches trusted catalogue metadata and downloads.
+- Installation requires the player to press Install in the Greenie Store confirmation window.
+- The installer associates .greenie files with Greenie Store for the current Windows user.
+
+Security notes
+- Package JSON is size-limited and validated before use.
+- Game IDs are syntax-checked and resolved against the Store catalogue.
+- Package files do not supply executable paths, arbitrary URLs, or install commands.
+
+Build/testing
+- Run npm ci, then npm run build on Windows.
+- The Windows installer and URL/file associations must be tested on a Windows machine before distribution.
