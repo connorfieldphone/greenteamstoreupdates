@@ -1,0 +1,104 @@
+# 🟢 GREENIE STORE V7.0.0
+## THE BIG V7 UPDATE — OFFICIAL PATCH NOTES
+
+A major Greenie Store update is here! V7.0.0 brings a refreshed interface, new tabs, Friends improvements, customization options and important reliability fixes.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# 🆕 NEW FEATURES
+
+### 🗂️ New Tabs
+- Added new application tabs.
+- Improved access to different sections.
+- Improved navigation between features.
+- Updated the tab experience.
+
+### 👥 FRIENDS & ONLINE
+- Added a brand-new **ESC button** inside the Friends section.
+- Added an Escape-key pause menu.
+- Improved Friends section navigation.
+- Improved the Online section.
+- Introduced a more professional, tactical-inspired appearance.
+- Improved menu interactions and usability.
+
+### 🎨 CUSTOMIZATION
+- Added background colour customization.
+- Added accent colour customization.
+- Improved interface personalization.
+
+### 🔔 NOTIFICATIONS
+- Improved desktop notifications.
+- Improved notification handling.
+- Improved system tray functionality.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# 🎨 UI & VISUAL IMPROVEMENTS
+
+- Refreshed the overall Greenie Store interface.
+- Improved button styling.
+- Updated menus and navigation.
+- Improved spacing and layout consistency.
+- Refreshed the Friends and Online appearance.
+- Improved the overall visual presentation.
+- Made the interface feel more polished and organized.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# 🛠️ MAJOR BUG FIXES
+
+### VERSIONING & UPDATE SYSTEM
+- Improved version comparison accuracy.
+- Fixed version ordering problems.
+- Improved comparisons between versions such as 1.0.0 and 1.0.1.
+- Improved numeric version comparison.
+- Improved prerelease version handling.
+- Improved update version matching.
+- Improved update checking reliability.
+- Improved release information handling.
+- Improved version detection.
+
+### 📥 DOWNLOAD FIXES
+- Improved download reliability.
+- Improved download error handling.
+- Improved download operation handling.
+- Improved general download consistency.
+
+### 🔐 LOGIN & SAVED DATA FIXES
+- Improved login reliability.
+- Improved saved-data handling.
+- Improved consistency when restoring saved information.
+
+### ⚙️ GENERAL STABILITY
+- Improved application startup reliability.
+- Improved error handling.
+- Improved supporting background processes.
+- Improved general application consistency.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# 🔄 GENERAL CHANGES
+- Replaced outdated interface elements where redesigned versions were introduced.
+- Improved existing feature presentation.
+- Reorganized parts of the application experience.
+- Improved navigation and usability.
+
+# 🗑️ REMOVED CONTENT
+No confirmed permanent user-facing feature removals are listed for V7.0.0.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# 🎄 WHAT'S NEXT?
+
+**GREENIE STORE V8.0.0 — CHRISTMAS UPDATE**
+
+A future major update is planned. More information will be announced separately.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# 🟢 THANK YOU FOR USING GREENIE STORE!
+
+**GREENIE STORE V7.0.0**
+
+A NEW LOOK. NEW FEATURES. A BETTER EXPERIENCE.
+
