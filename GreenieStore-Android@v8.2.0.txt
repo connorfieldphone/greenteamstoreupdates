@@ -1,0 +1,14 @@
+GREENIE STORE ANDROID — VERSION 8.2.0
+
+WHAT'S NEW
+- Improved game launcher experience.
+- Added game search.
+- Added favourites.
+- Improved game downloads.
+- Added download progress display.
+- Improved installed game launching.
+- Improved game icon detection.
+- General bug fixes and improvements.
+
+UPDATE NOTES
+Download and install the APK to update Greenie Store. Android may ask you to approve installation.
